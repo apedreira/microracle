@@ -191,25 +191,16 @@ ui <- navbarPage(
           )
         ),
 
-        hr(),
-      h2("Funding"),
-      tags$ul(
-   tags$li(
-    "The development of Microracle was supported by project ",
-    tags$a(
-      href = "https://www.sciencedirect.com/science/article/pii/S1466856425003911?via%3Dihub#GS2",
-      target = "_blank",
-      rel = "noopener noreferrer",
-      "PID2022-136817OB-I00"),
-    " (MCIN/AEI/10.13039/501100011033/FEDER)."),
+hr(),
+h2("Funding"),
+tags$ul(
   tags$li(
-    "Additional support was provided through grant ",
-    tags$a(
-      href = "https://www.sciencedirect.com/science/article/pii/S1466856425003911?via%3Dihub#GS2",
-      target = "_blank",
-      rel = "noopener noreferrer",
-      "IN607B 2023/04"),
-    " funded by Xunta de Galicia.")),
+    "The development of Microracle was supported by project PID2022-136817OB-I00 (MCIN/AEI/10.13039/501100011033/FEDER)."
+  ),
+  tags$li(
+    "Additional support was provided through grant IN607B 2023/04, funded by Xunta de Galicia."
+  )
+),
         
         h2("Contact & Support"),
         p(HTML("For scientific inquiries regarding web content, please contact <strong>Míriam R. García</strong> (miriamr@iim.csic.es) or <strong>Adrián Pedreira</strong> (apedreira@iim.csic.es).")),
