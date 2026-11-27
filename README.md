@@ -37,3 +37,7 @@ Microracle is a project in early development, so you may encounter some bugs on 
 ## Access
 
 Microracle can be freely accessed from [https://microracle.shinyapps.io/Microracle/](https://microracle.shinyapps.io/Microracle/). No requirements other than internet connection from a web browser are necessary.
+
+## Funding
+We thank the grants 
+- PID2022-136817OB-I00 funded by MCIN/AEI/10.13039/501100011033/FEDER 
